@@ -9,8 +9,6 @@ venv/
 *.log
 /tmp/
 refs/
-*.jpg
-!assets/*.jpg
 
 # 系统
 .DS_Store
