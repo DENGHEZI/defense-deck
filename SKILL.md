@@ -85,6 +85,7 @@ P06 2.2 目标与技术路线  P12 致谢
 | `references/visual-system.md` | 定版式时：完整配色表、字号阶梯、母版骨架尺寸 |
 | `references/layout-patterns.md` | 写页时：封面斜切底图、编号页眉、深蓝横幅、三列卡、对比表等可复制片段 |
 | `references/reference-decoding.md` | 有参考案例时：从图片型文章/截图里提取配色、页眉、版式骨架的方法 |
+| `assets/reference/` | 需要对照实物时：`award-defense-01~09` 为科技奖答辩母版样例（P03/P07 即按其复现），`teaching-innovation-01~06` 为框架图结构样例 |
 
 ## 七、辅助脚本
 
